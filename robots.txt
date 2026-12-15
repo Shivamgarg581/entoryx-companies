@@ -1,3 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /admin
+Disallow: /search
+Disallow: /saved
 Sitemap: https://companies.entoryx.bond/sitemap.xml
+Sitemap: https://entoryx.bond/sitemap-index.xml
